@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="560" viewBox="0 0 640 560" role="img" aria-labelledby="title description">
+  <title id="title">Layers of protection around your business</title>
+  <desc id="description">Three rings protect a business: people and access, apps and data, cloud and servers. Attacks stop at the outer ring while trusted traffic passes through.</desc>
+  <defs>
+    <radialGradient id="halo">
+      <stop stop-color="#4f7cf0" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#4f7cf0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="core" x2="1" y2="1">
+      <stop stop-color="#1b3153"/>
+      <stop offset="1" stop-color="#101725"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#3f6fe0"/>
+      <stop offset=".54" stop-color="#5285ee"/>
+      <stop offset="1" stop-color="#5bb8d6"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r=".7" fill="#98a2b4" opacity=".16"/>
+    </pattern>
+    <style>
+      text { font-family: Inter, Arial, sans-serif; }
+      .small { fill: #98a2b4; font-size: 11px; letter-spacing: 1.6px; }
+      .label { fill: #edf0f6; font-size: 12.5px; font-weight: 500; }
+      .ring { fill: none; stroke: #2c3c58; stroke-width: 1.5; }
+      .sweep { fill: none; stroke-width: 2; stroke-linecap: round; transform-box: view-box; transform-origin: 320px 276px; animation: turn 16s linear infinite; }
+      .sweep--mid { animation-duration: 22s; animation-direction: reverse; }
+      .sweep--in { animation-duration: 12s; }
+      .wire { fill: none; stroke: #30415d; stroke-width: 1.2; stroke-dasharray: 3 6; }
+      .attack { fill: none; stroke: #e07482; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 8 192; animation: carry 3.6s linear infinite; }
+      .trusted { fill: none; stroke: #5bb8d6; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 8 192; animation: carry 4.4s linear infinite; }
+      .b { animation-delay: -1.3s; }
+      .c { animation-delay: -2.5s; }
+      .hit { fill: none; stroke: #e07482; stroke-width: 1.5; transform-box: fill-box; transform-origin: center; animation: hit 3.6s ease-out infinite; }
+      @keyframes carry { to { stroke-dashoffset: -200; } }
+      @keyframes turn { to { transform: rotate(360deg); } }
+      @keyframes hit { 0%, 84% { opacity: 0; transform: scale(.4); } 90% { opacity: .9; } 100% { opacity: 0; transform: scale(1.7); } }
+      @media (prefers-reduced-motion: reduce) { .attack, .trusted, .sweep, .hit { animation: none; } .hit { opacity: .6; } }
+    </style>
+  </defs>
+
+  <rect x="16" y="16" width="608" height="528" rx="24" fill="#0a0e16"/>
+  <rect x="16" y="16" width="608" height="528" rx="24" fill="url(#grid)"/>
+  <circle cx="320" cy="276" r="250" fill="url(#halo)"/>
+  <text x="44" y="62" class="small">LAYERED PROTECTION</text>
+
+  <g class="wire">
+    <path d="M40 150 L151 196"/>
+    <path d="M40 276 H137"/>
+    <path d="M40 402 L151 356"/>
+    <path d="M600 276 H378"/>
+  </g>
+
+  <circle class="ring" cx="320" cy="276" r="183"/>
+  <circle class="ring" cx="320" cy="276" r="134"/>
+  <circle class="ring" cx="320" cy="276" r="85"/>
+  <circle class="sweep" cx="320" cy="276" r="183" stroke="#4f7cf0" pathLength="100" stroke-dasharray="16 84"/>
+  <circle class="sweep sweep--mid" cx="320" cy="276" r="134" stroke="#5285ee" pathLength="100" stroke-dasharray="14 86"/>
+  <circle class="sweep sweep--in" cx="320" cy="276" r="85" stroke="#5bb8d6" pathLength="100" stroke-dasharray="18 82"/>
+
+  <path class="attack" d="M40 150 L151 196" pathLength="200"/>
+  <path class="attack b" d="M40 276 H137" pathLength="200"/>
+  <path class="attack c" d="M40 402 L151 356" pathLength="200"/>
+  <circle class="hit" cx="151" cy="200" r="9"/>
+  <circle class="hit b" cx="137" cy="276" r="9"/>
+  <circle class="hit c" cx="151" cy="352" r="9"/>
+  <path class="trusted" d="M600 276 H378" pathLength="200"/>
+
+  <g text-anchor="middle">
+    <rect x="249" y="80" width="142" height="27" rx="13.5" fill="#111725" stroke="#2c3c58"/>
+    <text x="320" y="98" class="label">Cloud &amp; servers</text>
+    <rect x="263" y="129" width="114" height="27" rx="13.5" fill="#111725" stroke="#2c3c58"/>
+    <text x="320" y="147" class="label">Apps &amp; data</text>
+    <rect x="255" y="178" width="130" height="27" rx="13.5" fill="#111725" stroke="#2c3c58"/>
+    <text x="320" y="196" class="label">People &amp; access</text>
+  </g>
+
+  <path d="M320 222 L367 249 V303 L320 330 L273 303 V249 Z" fill="url(#core)" stroke="url(#mark)" stroke-width="2"/>
+  <path d="M310 256 V251 a10 10 0 0 1 20 0 V256" fill="none" stroke="#5bb8d6" stroke-width="2" stroke-linecap="round"/>
+  <rect x="305" y="256" width="30" height="22" rx="5" fill="none" stroke="#5bb8d6" stroke-width="2"/>
+  <circle cx="320" cy="267" r="2.4" fill="#5bb8d6"/>
+  <text x="320" y="298" text-anchor="middle" fill="#edf0f6" font-size="11" font-weight="600">Your business</text>
+
+  <text x="44" y="136" fill="#e07482" font-size="11" letter-spacing="1.2">ATTACKS</text>
+  <text x="596" y="262" text-anchor="end" fill="#5bb8d6" font-size="11" letter-spacing="1.2">TRUSTED</text>
+
+  <path d="M44 490 H596" stroke="#26334a"/>
+  <text x="44" y="519" class="small" style="font-size:10px;letter-spacing:1px">CHECK</text>
+  <text x="320" y="519" text-anchor="middle" class="small" style="font-size:10px;letter-spacing:1px">FIX</text>
+  <text x="596" y="519" text-anchor="end" class="small" style="font-size:10px;letter-spacing:1px">CARE</text>
+</svg>
