@@ -15,7 +15,10 @@ Intended domain: **sentira.si** (in registration).
 │   │   ├── sentira-data-flow.svg # animated operational-AI hero diagram
 │   │   ├── hero-nobg.png # retained previous hero image
 │   │   ├── hero.jpg      # retained source image
-│   │   └── og.svg        # social share image
+│   │   ├── og.svg        # social share image
+│   │   ├── sentira-security-layers.svg # animated cyber security hero diagram
+│   │   └── og-cyber-security.png # cyber security share image
+│   ├── cyber-security/   # /cyber-security/ page with its own CSS and JS
 │   ├── index.html        # single-page site and copy
 │   ├── main.js           # navigation and scroll interactions
 │   ├── netlify.toml      # deployment and response headers
@@ -60,7 +63,12 @@ Netlify provisions HTTPS automatically.
 
 ## Editing
 
-All text lives in `site/index.html`. Colors and spacing are CSS variables at the
+Homepage text lives in `site/index.html`; the cyber security page is
+`site/cyber-security/index.html`. Link straight to one situation with its panel
+ID, for example `/cyber-security/#p-server`.
+
+Both pages include the Cloudflare Web Analytics tag. Keep it when editing.
+ Colors and spacing are CSS variables at the
 top of `site/styles.css` (`--grad`, `--bg`, `--text`, etc.).
 
 The hero diagram is a self-contained SVG using CSS-animated data signals. It follows the site's blue/cyan palette and becomes static when `prefers-reduced-motion: reduce` is enabled. No animation library or build step is required.
